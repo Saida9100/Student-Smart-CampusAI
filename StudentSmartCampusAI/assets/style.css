@@ -1,0 +1,126 @@
+/* Custom Premium CSS for Student Smart Campus AI */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Global Reset & Typography */
+html, body, [class*="css"] {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Background & Theme */
+.stApp {
+    background-color: #f4f7fe;
+    color: #2b3674;
+}
+
+/* Sidebar Styling */
+[data-testid="stSidebar"] {
+    background: linear-gradient(135deg, #4b0082 0%, #1e90ff 100%);
+    color: white;
+    transition: all 0.3s ease-in-out;
+}
+[data-testid="stSidebar"] * {
+    color: white !important;
+}
+
+/* Sidebar Nav Hover Animation */
+[data-testid="stSidebarNav"] li:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateX(5px);
+    border-radius: 10px;
+    transition: all 0.2s;
+}
+
+/* Cards & Containers */
+.custom-card {
+    background-color: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0px 10px 20px rgba(112, 144, 176, 0.12);
+    margin-bottom: 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.custom-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 15px 25px rgba(112, 144, 176, 0.2);
+}
+
+.card-title {
+    font-size: 1.1rem;
+    color: #a3aed0;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+.card-value {
+    font-size: 2rem;
+    color: #2b3674;
+    font-weight: 700;
+}
+
+/* Gradient Headers */
+h1 {
+    background: linear-gradient(to right, #4318ff, #868cff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 700 !important;
+}
+h2, h3 {
+    color: #2b3674;
+}
+
+/* Professional Buttons */
+.stButton > button {
+    background: linear-gradient(135deg, #4318ff 0%, #868cff 100%);
+    color: white !important;
+    border: none;
+    border-radius: 10px;
+    padding: 0.5rem 1.5rem;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+.stButton > button:hover {
+    background: linear-gradient(135deg, #868cff 0%, #4318ff 100%);
+    box-shadow: 0 4px 15px rgba(67, 24, 255, 0.4);
+    transform: translateY(-2px);
+}
+
+/* Inputs and Forms */
+.stTextInput > div > div > input,
+.stSelectbox > div > div > div,
+.stDateInput > div > div > input,
+.stNumberInput > div > div > input {
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    padding: 10px;
+    background-color: #ffffff !important;
+    color: #2b3674 !important;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.02);
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+.stTextInput > div > div > input:focus,
+.stSelectbox > div > div > div:focus-within {
+    border-color: #4318ff;
+    box-shadow: 0 0 0 2px rgba(67, 24, 255, 0.2);
+}
+
+/* Tables */
+[data-testid="stDataFrame"] {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0px 5px 14px rgba(112, 144, 176, 0.1);
+}
+
+/* Dataframe header styling */
+thead tr th {
+    background-color: #f4f7fe !important;
+    color: #a3aed0 !important;
+    font-weight: 600 !important;
+}
+
+/* Alert Messages Override */
+.stAlert {
+    border-radius: 10px;
+}
+
+/* Dark Mode Toggle support - Streamlit has a built in dark mode, but we can style if we want to override */
+/* We'll rely on standard Streamlit config for true dark mode to not overcomplicate the CSS */
